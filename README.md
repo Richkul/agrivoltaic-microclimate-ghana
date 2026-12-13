@@ -4,7 +4,7 @@ SECTION 4 REPRODUCIBILITY SCRIPT
 
 Files
 - section4_reproducibility.py : complete analysis script
-- Compiled_Data (3)(2).xlsx : required source workbook (keep in same folder as the script)
+- Compiled_Data (3).xlsx : required source workbook (keep in same folder as the script)
 
 Install dependencies
     python -m pip install pandas numpy matplotlib scipy openpyxl
