@@ -1,4 +1,4 @@
-# agrivoltaic-microclimate-ghana
+# agrivoltaic-microclimate Across Contrasting Agroecological Zones
 Data and analysis for “Sensor-Based Assessment of Agrivoltaic Microclimates Across Contrasting Agroecological Zones in Ghana.”
 SECTION 4 REPRODUCIBILITY SCRIPT
 
