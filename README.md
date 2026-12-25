@@ -23,8 +23,6 @@ Main outputs
 - QC_channel_audit.csv
 - paired_daily_differences.csv
 - Section4_reproducibility_workbook.xlsx
-- PNG and PDF figures for soil moisture, soil temperature, canopy air temperature,
-  canopy relative humidity, and paired daily AV-AG differences.
 
 Important interpretation notes
 1. No missing observations are imputed or interpolated.
@@ -32,14 +30,9 @@ Important interpretation notes
 3. RSM is suppressed where the synchronized AG soil-moisture reference is <= 0.5%.
 4. MTR is calculated as PV-only module temperature minus crop-specific AV module
    temperature, for synchronized records with PV-only irradiance > 20 W/m2.
-5. Table 5 paired t-tests use daily means and reproduce the manuscript's approach.
-   They do not correct for temporal autocorrelation, and daily records are not
-   independent experimental plot replicates.
+5. Table in SM_paired t-tests use daily means and reproduce the manuscript's approach.
 6. Inspect QC_channel_audit.csv and reconcile it with the manuscript's Table 3 and
    supplementary quality-control tables before submission.
-7. Check the recomputed Table 6 values against the manuscript. In particular,
-   some MTR extrema may differ from the current manuscript table even where means
-   are close. Do not overwrite manuscript values until this difference is resolved.
 
 The script uses the source workbook's Tamale soil-moisture AV headers (SH_AV_*)
 and Kumasi headers (SM_AV_*), preserving the naming found in the workbook.
