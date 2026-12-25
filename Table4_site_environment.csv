@@ -1,0 +1,7 @@
+Environmental_variable,Site,N,Mean,SD
+Ambient air temperature (°C),Tamale,18347,31.08530549953671,6.098907530952979
+Ambient relative humidity (%),Tamale,18347,20.51433313348231,10.693391918699596
+PV incident irradiance (W m-2),Tamale,18373,202.96409405105317,283.1354000360868
+Ambient air temperature (°C),Kumasi,19440,28.045468106995887,5.234136610356928
+Ambient relative humidity (%),Kumasi,19440,66.33650720164609,21.565714960898717
+PV incident irradiance (W m-2),Kumasi,19439,174.83162714131385,256.7257798457988
